@@ -3,6 +3,7 @@
     "name": "Taskwarrior",
     "description": "Show pending Taskwarrior tasks sorted by urgency",
     "version": "1.0.0",
+    "requires_dms": ">=2.0.0",
     "author": "cyrylas",
     "icon": "task_alt",
     "type": "widget",

@@ -4,6 +4,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "translations.js" as Tr
 
 PluginComponent {
@@ -112,7 +113,7 @@ PluginComponent {
         Row {
             spacing: (root.barConfig?.noBackground ?? false) ? 1 : 2
 
-            DankIcon {
+            DIcon {
                 name: "task_alt"
                 size: Theme.barIconSize(root.barThickness, -4)
                 color: Theme.widgetIconColor
@@ -132,7 +133,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 name: "task_alt"
                 size: Theme.barIconSize(root.barThickness)
                 color: Theme.widgetIconColor
@@ -157,7 +158,7 @@ PluginComponent {
             headerActions: Component {
                 Row {
                     spacing: 4
-                    DankActionButton {
+                    DActionButton {
                         iconName: "add"
                         iconColor: Theme.surfaceVariantText
                         buttonSize: 28
@@ -168,7 +169,7 @@ PluginComponent {
                             if (!root.showAddInput) addInput.text = ""
                         }
                     }
-                    DankActionButton {
+                    DActionButton {
                         iconName: "refresh"
                         iconColor: Theme.surfaceVariantText
                         buttonSize: 28
@@ -188,7 +189,7 @@ PluginComponent {
                     width: parent.width
                     spacing: 4
 
-                    DankTextField {
+                    DTextField {
                         id: addInput
                         placeholderText: tr("e.g. Buy milk +shopping priority:H")
                         width: parent.width - submitBtn.width - parent.spacing
@@ -199,7 +200,7 @@ PluginComponent {
                         }
                     }
 
-                    DankButton {
+                    DButton {
                         id: submitBtn
                         text: tr("Add")
                         onClicked: root.submitTask(addInput)
@@ -309,7 +310,7 @@ PluginComponent {
                                     }
                                 }
                             }
-                            DankActionButton {
+                            DActionButton {
                                 iconName: "check_circle"
                                 iconColor: Theme.primary
                                 buttonSize: 28
